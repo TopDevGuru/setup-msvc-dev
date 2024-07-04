@@ -1,9 +1,7 @@
-### 3.0.0
+### 3.0.1
 
-_Released 2023 Sep 26_
+_Released 2024 Jul 04_
 
-#### Improvements
+#### Overview
 
-- Updated to the node20 runtime by default.
-    - This requires a minimum [Actions Runner](https://github.com/actions/runner/releases/tag/v2.308.0)
-      version of v2.308.0 to run.
+This is a maintenance release only and does not contain any behavioral change.
