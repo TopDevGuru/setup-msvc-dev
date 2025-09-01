@@ -1,6 +1,6 @@
-### 3.0.1
+### 3.0.2
 
-_Released 2024 Jul 04_
+_Released 2025 Sep 01_
 
 #### Overview
 
